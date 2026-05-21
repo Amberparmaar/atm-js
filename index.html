@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern ATM Machine</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="atm">
+        <div class="bento-grid">
+            <!-- SCREEN -->
+            <div class="screen" id="screen">
+                <h2>Welcome 👋</h2>
+                <p>Please Insert Your ATM Card</p>
+            </div>
+
+            <!-- CARD BOX -->
+            <div class="card-box">
+                <div class="card-slot">
+                    <div class="card" id="card">
+                        <div class="bank-name">OPEN BANK</div>
+                        <div class="chip"></div>
+                        <div class="card-number">1234 5678 9012 3456</div>
+                        <div class="card-bottom">
+                            <div class="card-name">AMBER SHOUKAT</div>
+                            <div class="card-valid">12/30</div>
+                        </div>
+                    </div>
+                </div>
+                <button id="insertBtn">Insert Card</button>
+            </div>
+
+            <!-- KEYPAD -->
+            <div class="action-panel">
+                <div class="keypad">
+                    <button onclick="pressKey(1)">1</button>
+                    <button onclick="pressKey(2)">2</button>
+                    <button onclick="pressKey(3)">3</button>
+                    <button onclick="pressKey(4)">4</button>
+                    <button onclick="pressKey(5)">5</button>
+                    <button onclick="pressKey(6)">6</button>
+                    <button onclick="pressKey(7)">7</button>
+                    <button onclick="pressKey(8)">8</button>
+                    <button onclick="pressKey(9)">9</button>
+                    <button class="clear" onclick="clearPin()">C</button>
+                    <button onclick="pressKey(0)">0</button>
+                    <button class="enter" onclick="checkPin()">Enter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
